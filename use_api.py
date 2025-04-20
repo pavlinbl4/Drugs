@@ -18,7 +18,7 @@ DRUGS_FULL_NAMES = [
 
 ]
 
-FAVORITE_DRUGS_SRORIES = [
+FAVORITE_DRUGS_STORES = [
 
 ]
 
@@ -60,7 +60,7 @@ def find_drug_in_store_api(drug_name: str) -> list:
     drug_store_list = []
     for item in result['result']:
         if item['drugName'] in DRUGS_FULL_NAMES and item['regionalCount']:
-            drug_store_list.append(item['storeAddress'])
+            drug_store_list.append(item)
 
         # logger.info(item['storeAddress'])
         # logger.info(item['regionalCount'])
